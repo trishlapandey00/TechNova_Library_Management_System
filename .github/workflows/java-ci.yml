@@ -1,0 +1,28 @@
+name: Java CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Compile project
+        run: javac -d bin src/com/technova/lms/*.java
+
+      - name: Run application (non-interactive smoke test)
+        run: |
+          mkdir -p data
+          printf "4\n1\nAlice\n1\n201\nClean Code\nRobert Martin\n2\n7\n" | java -cp bin com.technova.lms.Main
