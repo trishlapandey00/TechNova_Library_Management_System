@@ -5,7 +5,7 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
 A console-based Library Management System built in core Java as part of the
-**TechNova Java Programming Internship (Task 3)**. It manages both books and
+**TechNova Java Programming Internship . It manages both books and
 members, with a menu-driven interface and persistent file storage.
 
 ## ✨ Features
@@ -79,28 +79,6 @@ You'll see a menu:
 Enter your choice:
 ```
 
-**Tip:** Register a member (option 4) and add a book (option 1) before
-trying to issue a book (option 5) — issuing requires both a valid book ID
-and a valid member ID.
-
-## ▶️ Running It "On GitHub"
-
-GitHub doesn't execute interactive console programs directly in the browser,
-but this repo includes a **GitHub Actions** workflow
-(`.github/workflows/java-ci.yml`) that automatically:
-1. Checks out the code
-2. Installs a JDK
-3. Compiles the project
-4. Runs it with sample input as a smoke test
-
-Every push to `main` triggers this pipeline — check the **Actions** tab of
-the repository to watch it build and run in the cloud, and see the green ✅
-build badge above update automatically.
-
-If you want a full interactive session in the browser (not just an
-automated run), open the repo in **GitHub Codespaces**
-(`Code` → `Codespaces` → `Create codespace on main`), then run the same
-`javac`/`java` commands above in the Codespace terminal.
 
 ## 📌 About This Project
 
